@@ -255,4 +255,4 @@ Este proyecto es de uso académico y propiedad de **SweetCode**
 
 ---
 
-**EstateHub** - Análisis Inmobiliario Inteligente
+**EstateHub** - Análisis Inmobiliario Inteligente"# Estatehub-compose" 
